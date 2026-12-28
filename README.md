@@ -1,6 +1,6 @@
 # Joji Website
 
-<p align="center"><img src="docs/home.webp" width="100%" alt="Home page of the Joji website: a red-lit portrait beside the words Hello, I'm, with the names Joji and George Miller trading places"></p>
+<p align="center"><img src="docs/home.avif" width="100%" alt="Home page of the Joji website: a red-lit portrait beside the words Hello, I'm, with the names Joji and George Miller trading places"></p>
 
 A fan-made website for the artist Joji that brings his story, songs and music videos into one place. Designed and built by Abby Chiu.
 
@@ -11,7 +11,7 @@ A fan-made website for the artist Joji that brings his story, songs and music vi
   <img src="docs/laptop.webp" width="49%" alt="The songs page open on a black laptop in a dark, red-lit room">
 </p>
 
-<p align="center"><img src="docs/demo.webp" width="100%" alt="Demo on a black laptop: the home page, the about page, then the song player"></p>
+<p align="center"><img src="docs/demo.avif" width="100%" alt="Demo on a black laptop: the home page, the about page, then the song player"></p>
 
 ## Pages
 

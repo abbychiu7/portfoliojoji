@@ -1,48 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <link
-      href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-    />
-    <link rel="stylesheet" href="styleu.css"/>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <title>Joji </title>
-    <body>
-        <nav>
-            <div class="logo">Web by aplbgc</div>
-            <ul class="nav-list">
-                 <li><a href="index.html">HOME</a></li> 
-                 <li><a href="about.html">ABOUT</a></li>
-                 <li><a href="albums.html">SONGS</a></li>
-                <li><a href="Mvs.html">MUSIC VIDEOS</a></li>
-            </ul>
-            <div class="links">
-                    <a href="https://www.youtube.com/@joji"><i class="fa fa-youtube"></i></a>
-                    <a href="https://www.instagram.com/sushitrash/?hl=en/"><i class="fa fa-instagram"></i></a>
-                    <a href="https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq"><i class="fa fa-spotify"></i></a>
-              
-            </div>
-        </nav>
-        <div class="text">
-            <div class="JOJI">
-                <span class="topline">Hello</span>
-                <h1>I'm <span class="multitext"></span></h1>
-            </div>
-        </div>
-        <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
-        <script>
-            var typingEffect = new Typed(".multitext", {
-                strings : ["Joji", "George Miller" ],
-                loop : true,
-                typeSpeed : 100,
-                backSpeed : 80,
-                backDelary : 1500,
-            })
-        </script>
-    </body>
-</html> 
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joji</title>
+<meta name="description" content="Joji: his story, songs and music videos in one place.">
+<meta name="theme-color" content="#0c090a">
+<link rel="preload" href="font/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<header class="bar"><a class="logo" href="index.html" lang="ja" aria-label="Joji, home">じょうじ</a><nav aria-label="Main"><ul><li><a href="index.html" aria-current=page>Home</a></li><li><a href="about.html">About</a></li><li><a href="albums.html">Songs</a></li><li><a href="Mvs.html">Videos</a></li></ul></nav>
+  <ul class="out-links"><li><a href="https://www.youtube.com/@joji">YouTube</a></li><li><a href="https://www.instagram.com/sushitrash/">Instagram</a></li><li><a href="https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq">Spotify</a></li></ul></header>
+<main class="stage">
+  <img class="portrait" src="img/portrait.webp" width="1920" height="1080" alt="Joji in red light, looking into the camera">
+  <div class="hello">
+    <h1 aria-label="Hello, I’m Joji"><span class="rise">Hello, I’m</span><span class="names rise" aria-hidden="true"><b>Joji</b><b>George Miller</b></span></h1>
+    <p class="rise">Singer, songwriter and producer.</p>
+    <a class="btn glass rise" href="albums.html">Listen</a>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

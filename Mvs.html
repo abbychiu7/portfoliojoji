@@ -1,100 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <link
-      href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styleu.css"/>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <title>JOJI Zefanya</title>
-    <body>
-        <nav>
-            <div class="logo">JOJI</div>
-            <ul class="nav-list">
-                 <li><a href="main.html">HOME</a></li> 
-                 <li><a href="about.html">ABOUT</a></li>
-                 <li><a href="albums.html">SONGS</a></li>
-                <li><a href="#">MUSIC VIDEOS</a></li>
-            </ul>
-            <div class="links">
-                    <a href="https://www.youtube.com/results?search_query=joji"><i class="fa fa-youtube"></i></a>
-                    <a href="https://www.instagram.com/sushitrash/?hl=en"><i class="fa fa-instagram"></i></a>
-                    <a href="https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq"><i class="fa fa-spotify"></i></a>
-              
-            </div>
-        </nav>
-        <link rel="stylesheet" href="mvs.css">
-
-        <body oncontextmenu="return false">
-            <div class="container">
-                <div id="video_player">
-                    <video controls poster="MusicVids/" class="video" id="video" muted autoplay>
-                        <source src="MusicVids/Joji - XNXX (Music Video).mp4" type="video/mp4">
-                        <h3 class="title">JOJI - XNXX (Official Music Video) </h3>
-                    </video>
-                    <div class="scrollBox">
-                        <div class="box">
-                            <video src="MusicVids/Joji - SLOW DANCING IN THE DARK.mp4" muted></video>
-                            <div class="box-content">
-                                <h3 class="title">Joji - Slow Dancing in the Dark(Official Music Video)</h3>
-                                <a href="MusicVids/Joji - SLOW DANCING IN THE DARK.mp4" class="button">Watch</a>
-                            </div>
-                        </div>
-                        <div class="box">
-                            <video src="MusicVids/Joji - Sanctuary (Official Video).mp4" muted></video>
-                            <div class="box-content">
-                                <h3 class="title">Joji - Sanctuary (Official Music Video)</h3>
-                                <a href="MusicVids/Joji - Sanctuary (Official Video).mp4" class="button">Watch</a>
-                            </div>
-                        </div>
-                        <div class="box">
-                            <video src="MusicVids/Joji - Gimme Love (Official Video).mp4" muted></video>
-                            <div class="box-content">
-                                <h3 class="title">Joji - Gimme Love (Official Music Video)</h3>
-                                <a href="MusicVids/Joji - Gimme Love (Official Video).mp4" class="button">Watch</a>
-                            </div>
-                        </div>
-                        <div class="box">
-                            <video src="MusicVids/Joji -  Glimpse of Us.mp4" muted></video>
-                            <div class="box-content">
-                                <h3 class="title">Joji - Glimpse of Us (Official Music Video)</h3>
-                                <a href="MusicVids/Joji -  Glimpse of Us.mp4" class="button">Watch</a>
-                            </div>
-                        </div>
-                        <div class="box">
-                            <video src="MusicVids/Joji - Die For You .mp4" muted></video>
-                            <div class="box-content">
-                                <h3 class="title">Joji - Die For You (Official Music Video)</h3>
-                                <a href="MusicVids/Joji - Die For You .mp4" class="button">Watch</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        
-            <script type="text/javascript">
-                let anchors = document.querySelectorAll('.button');
-                let links = [...anchors];
-        
-                for (let i = 0; i < links.length; i++) {
-                    links[i].onclick = handler;
-                }
-        
-                function handler(e) {
-                    e.preventDefault();
-                    let videotarget = this.getAttribute("href");
-                    let filename = videotarget.substr(0, videotarget.lastIndexOf('.'));
-                    let video = document.getElementById("video");
-                    video.removeAttribute("poster");
-                    let source = video.querySelector('source');
-                    source.src = filename + ".mp4";
-                    video.load();
-                    video.play();
-                }
-            </script>
-        </body>
-    </html> 
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music videos by Joji</title>
+<meta name="description" content="Six music videos by Joji.">
+<meta name="theme-color" content="#0c090a">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="font/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="videos-page">
+<header class="bar"><a class="logo" href="index.html" lang="ja" aria-label="Joji, home">じょうじ</a><nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="albums.html">Songs</a></li><li><a href="Mvs.html" aria-current=page>Videos</a></li></ul></nav>
+  <ul class="out-links"><li><a href="https://www.youtube.com/@joji">YouTube</a></li><li><a href="https://www.instagram.com/sushitrash/">Instagram</a></li><li><a href="https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq">Spotify</a></li></ul></header>
+<main class="videos">
+  <div class="screen rise"><video controls playsinline preload="none"></video></div>
+  <div class="list rise"><h1>Videos</h1><ul><li><button type="button" data-src="MusicVids/Joji%20-%20%20Glimpse%20of%20Us.mp4" data-poster="posters/glimpse-of-us.webp">Glimpse of Us</button></li><li><button type="button" data-src="MusicVids/Joji%20-%20SLOW%20DANCING%20IN%20THE%20DARK.mp4" data-poster="posters/slow-dancing.webp">Slow Dancing in the Dark</button></li><li><button type="button" data-src="MusicVids/Joji%20-%20Sanctuary%20%28Official%20Video%29.mp4" data-poster="posters/sanctuary.webp">Sanctuary</button></li><li><button type="button" data-src="MusicVids/Joji%20-%20Gimme%20Love%20%28Official%20Video%29.mp4" data-poster="posters/gimme-love.webp">Gimme Love</button></li><li><button type="button" data-src="MusicVids/Joji%20-%20Die%20For%20You%20.mp4" data-poster="posters/die-for-you.webp">Die For You</button></li><li><button type="button" data-src="MusicVids/Joji%20-%20XNXX%20%28Music%20Video%29.mp4" data-poster="posters/xnxx.webp">XNXX</button></li></ul></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 A fan-made website for the artist Joji that brings his story, songs and music videos into one place. Designed and built by Abby Chiu.
 
-**[View the live site](https://abbychiu7.github.io/portfoliojoji/)**
+<p align="center"><a href="https://abbychiu7.github.io/portfoliojoji/"><img src="docs/live-site.svg" width="220" alt="Live site"></a></p>
 
 ![The Home, About, Songs and Videos pages](docs/preview.webp)
 

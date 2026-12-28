@@ -1,0 +1,45 @@
+# Joji Website
+
+A fan-made website for the artist Joji that brings his story, songs and music videos into one place. Designed and built by Abby Chiu.
+
+**[View the live site](https://abbychiu7.github.io/portfoliojoji/)**
+
+![The Home, About, Songs and Videos pages](docs/preview.webp)
+
+## Pages
+
+- **Home**: a red-lit portrait, with the names Joji and George Miller fading in and out
+- **About**: his story and albums
+- **Songs**: a player that shows one cover at a time, with play, previous and next buttons (the left and right arrow keys work too)
+- **Videos**: a player with a list of six music videos
+
+The layout adapts to desktop and phone screens, and animations turn off for visitors who prefer reduced motion.
+
+## Built with
+
+HTML, CSS and JavaScript, with no frameworks and no build step. The font is Inter Tight.
+
+## Run it locally
+
+1. Clone the repository:
+
+   ```
+   git clone https://github.com/abbychiu7/portfoliojoji.git
+   ```
+
+2. Open the folder in VS Code and start the Live Server extension, or open `index.html` in a browser.
+
+## Files
+
+| Path | What it holds |
+| --- | --- |
+| `index.html`, `about.html`, `albums.html`, `Mvs.html` | The four pages: Home, About, Songs and Videos |
+| `style.css` | Styles for every page |
+| `script.js` | Page transitions, song player and video list |
+| `img/`, `posters/` | Portrait, song covers and video stills |
+| `Audio/`, `MusicVids/` | Songs and music videos |
+| `font/` | Inter Tight |
+
+## Credits
+
+This is an independent fan project and is not affiliated with Joji or his label. All music, videos, photos and cover art belong to their respective owners.
